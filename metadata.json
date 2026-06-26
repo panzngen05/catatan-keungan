@@ -1,0 +1,6 @@
+{
+  "name": "DompetKu",
+  "description": "Asisten asri catatan keuangan pribadi lengkap, modern, dan cerdas dengan statistik visual dan pelacak anggaran bulanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
